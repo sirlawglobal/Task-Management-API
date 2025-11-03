@@ -194,6 +194,3 @@ GET /tasks?completed=true
 | DELETE | `/tasks/:id`          | Delete a task                                          |
 
 
-
-Do you want me to make that?
-```
